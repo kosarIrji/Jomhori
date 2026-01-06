@@ -1,5 +1,5 @@
 import MapAnalysis from "./MapAnalysis";
-
+import Accordion from "./Accordion";
 import FloorChartSelector from "./FloorChartSelector";
 import GhedmatChartSelector from "./GhedmatChartSelector";
 /* eslint-disable no-unused-vars */
@@ -22,7 +22,7 @@ function PhysicalAnalysis() {
         viewport={{ once: true }}
       >
         <div className="col-span-1 lg:grid grid-cols-6 lg:gap-4 md:col-span-1 h-full ">
-          <div className="border col-span-4 bg-white/50 backdrop-blur-md rounded-2xl shadow-lg pb-6 sm:px-4 md:px-4 p-5 mt-3 ">
+          <div className="border col-span-3 bg-white/50 backdrop-blur-md rounded-2xl shadow-lg pb-6 sm:px-4 md:px-4 p-5 mt-3 ">
             <h3 className="text-3xl  w-full flex flex-row-reverse items-center text-right justify-end gap-2 font-modam font-extrabold text-[var(--text)] mb-4 leading-snug">
               بررسی کالبدی بافت شهری محله جمهوری
               <span className="">
@@ -32,48 +32,74 @@ function PhysicalAnalysis() {
             </h3>
             <div className=" md:leading-loose  whitespace-pre-line lg:leading-loose   text-justify text-base ">
               <p className="font-modam text-base md:leading-loose lg:leading-loos text-gray-800 ">
-                محله جمهوری دارای ساختاری{" "}
-                <strong className="text-orange-800">مسکونی و کم</strong> ارتفاع
-                است و بیشتر قطعات آن شامل ساختمان‌ های یک تا دو طبقه‌ اند. با
-                این حال، در امتداد خیابان ‌های اصلی مانند جمهوری و فردوسی،
-                ساختمان‌ های پنج تا هفت طبقه به چشم می‌خورد که بیانگر آغاز تحولی
-                در ساختار کالبدی و تمایل به ساخت ‌و ساز متراکم ‌تر است.
+                محله جمهوری{" "}
+                <strong className="text-red-800">
+                  دارای ساختاری مسکونی و کم‌ارتفاع
+                </strong>{" "}
+                است و بیشتر قطعات آن شامل ساختمان‌های یک تا دو طبقه‌اند. با این
+                حال، در امتداد خیابان‌های اصلی مانند جمهوری و فردوسی،
+                ساختمان‌های پنج تا هفت طبقه به چشم می‌خورد که بیانگر آغاز تحولی
+                در ساختار کالبدی و تمایل به ساخت‌وساز متراکم‌تر است.
               </p>
             </div>
             {/* باکس ۲: واقعیت آماری */}
-            <div className="bg-white/40 border-r-4 border-[var(--sidebar)] shadow-md mb-2 mt-2 p-2">
-              <p className="font-modam text-base md:leading-loose lg:leading-loose text-gray-800   ">
-                <span className="font-bold flex gap-1 text-base text-[var(--sidebar)]">
-                  <Landmark size={22} className="text-[var(--sidebar)]" />
-                  قدمت ساخت در محله جمهوری:
+            <Accordion
+              title={
+                <span className="font-bold flex gap-2  text-base text-orange-800">
+                  <Landmark size={22} className="text-orange-800" />
+                  تحلیل کالبدی محله جمهوری – بافتی در حال تحول:
                 </span>
-                از منظر قدمت، محله جمهوری دارای ۱۷۴ ساختمان با عمر ۳۰ تا ۵۰ سال
-                و ۲۴ ملک غیرقابل سکونت است که نشان‌دهنده فرسودگی نسبی بافت و
-                <strong className="text-red-800">ضرورت نوسازی</strong> بخشی از
-                کالبد محله می‌باشد. در کنار آن، وجود ۱۳ قطعه زمین بایر فرصت
-                مناسبی برای توسعه ساخت و ساز و پروژه‌ های مشارکتی فراهم کرده
-                است. در مقابل، ۱۶۹ ساختمان نوساز (۱ تا ۵ ساله)، ۳۰۵ ساختمان با
-                عمر متوسط (۵ تا ۱۵ ساله) و ۲۶ پروژه در حال ساخت، بیانگر{" "}
-                <strong>
-                  پویایی بازار ساخت ‌و ساز و جذابیت بالای محله برای
-                  سرمایه‌گذاران{" "}
-                </strong>
-                در سال‌ های اخیر است.
-              </p>
-            </div>
+              }
+              content={
+                <ul>
+                  <li>
+                    <strong className="text-red-800">
+                      •میانگین قدمت املاک: ۱۹ سال :
+                    </strong>{" "}
+                    <br /> نشان‌دهندهٔ وجود بافت میان‌سال و آغاز موج نوسازی در
+                    سال‌های اخیر. میانگین تعداد طبقات: ۲.۷ طبقه. <br />{" "}
+                  </li>
+                  <li>
+                    <strong className="text-red-800">
+                      • میانگین تعداد واحد در هر ساختمان: ۲.۷ واحد:
+                    </strong>{" "}
+                    <br />
+                    ساخت‌وساز عمدتاً به‌صورت نیمه‌آپارتمانی و کم‌ارتفاع است، اما
+                    در خیابان‌های اصلی به‌سمت ساخت عمودی حرکت کرده است.{" "}
+                    <br />{" "}
+                  </li>
+                  <li>
+                    <strong className="text-red-800">
+                      • ۱۶۹ واحد نوساز + ۳۰۵ واحد با عمر متوسط (۵ تا ۱۵ سال) :
+                    </strong>{" "}
+                    <br />
+                    نشانهٔ رونق ساخت‌وساز و جذب سرمایه‌گذاری. <br />{" "}
+                  </li>
+                  <li>
+                    <strong className="text-red-800">
+                      •۲۴ ملک غیرقابل سکونت + ۱۳ قطعه زمین بایر :
+                    </strong>{" "}
+                    <br />
+                    فرصت مناسب برای نوسازی و پروژه‌های مشارکتی . <br />{" "}
+                  </li>
+                </ul>
+              }
+            />
 
             <p className="font-modam text-base md:leading-loose lg:leading-loose text-gray-800 ">
-              به طور کلی این محله، ظرفیت بالایی برای <strong className="text-green-800">نوسازی وبازآفرینی</strong> شهری
-              دارد. ساختمان ‌های قدیمی و زمین‌ های بایر، فرصت‌ های خوبی برای
-              توسعه ‌اند و ساخت ‌و ساز های جدید در کنار خیابان‌ های اصلی، نشانه‌
-              ای از حرکت به ‌سوی  <strong>بلند مرتبه ‌سازی </strong>است. اگر این روند با برنامه
-              ‌ریزی و طراحی اصولی همراه شود، می‌تواند چهره محله را متحول و کیفیت
-              کالبدی آن را به‌ طور چشمگیری ارتقا دهد.
+              محله جمهوری{" "}
+              <strong className="text-red-800">ظرفیت بالایی برای نوسازی</strong>{" "}
+              دارد. وجود زمین‌های بایر و ساختمان‌های فرسوده فرصت مناسبی برای
+              توسعه ایجاد کرده و روند ساخت‌وساز جدید، نشانه‌ای از{" "}
+              <strong className="text-green-800">
+                حرکت به‌سوی نوسازی و بهبود
+              </strong>{" "}
+              چهره محله است.
             </p>
           </div>
 
           <motion.div
-            className="flex- flex-col gap-3 border col-span-2  bg-white/50 backdrop-blur-md rounded-2xl shadow-lg mt-3  sm:px-4 md:px-4 "
+            className="flex- flex-col gap-3 border col-span-3  bg-white/50 backdrop-blur-md rounded-2xl shadow-lg mt-3  sm:px-4 md:px-4 "
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}

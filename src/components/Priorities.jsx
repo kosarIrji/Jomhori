@@ -1,6 +1,9 @@
 import React from "react";
 import { TrendingUp } from "lucide-react";
 import Details from "../components/config/details.json";
+import {FaMoneyBillWave} from "react-icons/fa"
+
+
 
 export default function Priorities() {
   return (
@@ -30,7 +33,7 @@ export default function Priorities() {
             {Details.priorities[1].title}:
           </h2>
           <p className="text-white text-center md:mt-5 text-base">
-          سرمایه‌گذاری در محله جمهوری بر <strong>نوسازی بافت فرسوده و ساخت‌ و ساز بلند مرتبه</strong> با کاربری مختلط در حاشیه معابر اصلی متمرکز است.
+          سرمایه‌گذاری متمرکز بر نوسازی بافت فرسوده و ساخت بلندمرتبه با کاربری مختلط در حاشیه معابر اصلی.
           </p>
         </div>
         {/* Box 3 */}
@@ -39,20 +42,19 @@ export default function Priorities() {
             {Details.priorities[2].title}:{" "}
           </h2>
           <p className="text-gray-800 text-center md:mt-5 text-base">
-          ظرفیت توسعه مناسب <strong>برای کاربری‌ های مسکونی، اداری و خدماتی.</strong>
+          ظرفیت مناسب برای توسعه کاربری‌های مسکونی، اداری و خدماتی.
           </p>
         </div>
         {/* Box 4 */}
-        <div
-          className="rounded-xl shadow p-4 flex flex-col items-center justify-between w-full max-w-xs h-[190px] bg-gradient-to-t from-amber-600 via-amber-500 to-amber-700"
-        >
-          <h2 className="text-lg font-bold mb-2 text-gray-900">
-            {Details.priorities[3].title}:{" "}
-          </h2>
-          <p className="text-gray-800 text-center md:mt-5 text-base">
-        <strong>  متوسط رو به پایین</strong>؛ به دلیل بافت در حال نوسازی و جذب سرمایه جدید همچنین موقعیت مناسب.
-          </p>
-        </div>
+      </div>
+        <div className=" bg-white/40 mt-2 w-full flex border-r-4 border-green-800 shadow-md mb-1 pt-1 p-2 ">
+      <p className="text-gray-800   text-center  text-base">
+         
+          <strong className="text-green-900 w-full flex gap-2">
+          <FaMoneyBillWave size={20} />
+             ریسک سرمایه‌گذاری :</strong>با تقاضای بالا، موقعیت مناسب و روند نوسازی، ریسک سرمایه‌گذاری در این محله در سطح متوسط و منطقی است.
+  
+      </p>
       </div>
     </div>
   );

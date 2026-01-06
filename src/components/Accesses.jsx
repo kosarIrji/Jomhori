@@ -22,21 +22,20 @@ export default function Accesses() {
           className=" rounded-2xl shadow-sm p-5 border lg:col-span-2 bg-white/50 backdrop-blur-md "
         >
           <h3 className="text-3xl    w-full flex flex-row-reverse aling-centeritems-center text-right justify-end gap-2  font-modam font-extrabold   text-[var(--text)] mb-4 leading-snug">
-           تحلیل ساختار دسترسی و شبکه معابر شهری جمهوری
+            تحلیل ساختار دسترسی و شبکه معابر شهری جمهوری
             <span>
               <Map size={28} />
             </span>
           </h3>
           <p className="md:leading-loose lg:leading-loose font-modam  text-justify text-base  ">
-            محله جمهوری از نظر دسترسی به معابر اصلی شهر در وضعیت خیلی خوبی
-            قراردارد، <strong>خیابان جمهوری</strong> به عنوان محور مرکزی این محله و <strong>خیابان فردوسی
-       </strong>     که از مهم ترین معابر شهر به شمار می روند، نقش کلیدی در این دسترسی
-            ایفا می کنند. می توان گفت که حجم ترافیک با وجود میدان فردوسی، چهار
-            راه مادر و خیابان قیام در ساعات مختلف در این محله نسبتا بالاست. شبکه
-            معابر داخلی این محله ترکیبی از معابر<strong>  6تا 10</strong> متری است. از نظر کیفیت
-            آسفالت و پیاده محور بودن در<strong className="text-green-800"> وضعیت مطلوبی</strong> قرارد دارد.
+            محله جمهوری از نظر دسترسی به معابر اصلی بجنورد در وضعیت مطلوبی قرار
+            دارد. خیابان جمهوری به‌عنوان محور مرکزی، به همراه خیابان‌های فردوسی
+            و تربیت، از مسیرهای مهم و پویا به شمار می‌روند و نقش کلیدی در ارتباط
+            این محله با سایر نقاط شهر دارند. با وجود میدان فردوسی، چهارراه مادر
+            و خیابان قیام، <strong className="text-orange-800">حجم ترافیک در برخی ساعات نسبتاً بالاست</strong>. شبکه معابر
+            داخلی شامل خیابان‌هایی با عرض ۶ تا ۱۰ متر است و از <strong className="text-gray-800">نظر کیفیت آسفالت
+            و پیاده‌محور بودن در وضعیتی مناسب</strong> قرار دارد.
           </p>
-         
         </motion.div>
 
         <motion.div

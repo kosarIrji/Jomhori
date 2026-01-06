@@ -191,7 +191,7 @@ export default function GhedmatChartSelector({chartType}) {
       {loading ? (
         <div className="loading-message">در حال بارگذاری داده‌ها...</div>
       ) : (
-        <ResponsiveContainer width="100%" height={350}>
+        <ResponsiveContainer width="100%" height={300}>
           {renderChart()}
         </ResponsiveContainer>
       )}

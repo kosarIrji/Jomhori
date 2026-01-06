@@ -32,22 +32,20 @@ function History() {
         {/* عنوان و توضیحات */}
         <div className="lg:col-span-2">
           <h3 className="text-3xl  w-full flex flex-row-reverse items-center text-right justify-end gap-2 font-modam font-extrabold text-[var(--text)] mb-4 leading-snug">
-          {Details.alley.name} در گذر زمان؛ روایت شکل‌گیری و تحول یک محله 
+            {Details.alley.name} در گذر زمان؛ روایت شکل‌گیری و تحول یک محله
             <BookOpenIcon size={28} />
           </h3>
 
           <p className="md:leading-loose lg:leading-loose font-modam text-justify text-base ">
-            محله جمهوری به دلیل احداث خیابان جمهوری؛ با این نام شهرت یافته و
-            درگذشته اراضی آن عمدتاً <strong className="text-green-800">کشاورزی و باغی</strong> بود. از دهه ۸۰ گسترش خدمات
-            شهری و شکل‌گیری کاربری ‌های تجاری– خدماتی، هویت جدید و پویایی بیشتری
-            به این محله بخشید. بررسی تصاویر ماهواره ای در سال های 1343 و 1404 از
-            محله جمهوری نشان دهنده رشد چشمگیر ساختمان ها و بهبود معابر اصلی در
-            این محله می باشد که این رشد کالبدی به پویایی شهری و جذب سرمایه گذاری
-            در این محدوده افزوده است.
+            محله جمهوری که نام خود را از خیابان جمهوری گرفته، در گذشته اراضی
+            کشاورزی و باغی بود. از دهه ۸۰ با گسترش خدمات شهری و شکل‌گیری
+            کاربری‌های تجاری و خدماتی، هویتی تازه و پویاتر پیدا کرد. تصاویر
+            ماهواره‌ای سال‌های ۱۳۴۳ تا ۱۴۰۴ نشان‌دهنده رشد چشمگیر ساخت‌وساز و
+            بهبود معابر اصلی است؛ رشدی که به پویایی شهری و جذب سرمایه‌گذاری در
+            این محدوده کمک کرده است.
           </p>
         </div>
 
-        {/* تصاویر و فلش بین‌شان */}
         <div className="grid grid-cols-2 w-full gap-5  lg:mt-7 lg:col-span-2 relative">
           {/* تصویر اول */}
           <motion.div
@@ -62,30 +60,13 @@ function History() {
             <img
               src={images[0].src}
               loading="lazy"
-              alt={`محله  در سال ${images[0].year}`}
+              alt={`محله جمهوری  در سال ${images[0].year}`}
               className="rounded-xl shadow-md w-[170px] lg:max-w-[250px] object-cover"
             />
             <p className="text-center mt-3 text-orange-900 text-base leading-relaxed">
-              محله - سال {images[0].year}
+              محله جمهوری- سال {images[0].year}
             </p>
           </motion.div>
-
-          {/* فلش بین تصاویر
-          <motion.div
-            initial={{ opacity: 0, scale: 0.3 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ delay: 0.2 }}
-            className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10"
-          >
-            <ArrowBigLeftIcon
-              size={44}
-              className="hidden  lg:block text-orange-900 animate-bounce-left"
-            />
-            <ArrowBigDownIcon
-              size={44}
-              className="block  lg:hidden text-orange-900  mb-10 animate-bounce-down"
-            />
-          </motion.div> */}
 
           {/* تصویر دوم */}
           <motion.div
@@ -100,11 +81,11 @@ function History() {
             <img
               src={images[1].src}
               loading="lazy"
-              alt={`محله  در سال ${images[1].year}`}
+              alt={`محله جمهوری در سال ${images[1].year}`}
               className="rounded-xl shadow-md w-[170px] lg:max-w-[250px] object-cover"
             />
             <p className="text-center mt-3 text-orange-900 text-base leading-relaxed">
-              محله - سال {images[1].year}
+              محله جمهوری- سال {images[1].year}
             </p>
           </motion.div>
         </div>
@@ -113,7 +94,7 @@ function History() {
       {/* مودال بزرگنمایی تصویر */}
       {selectedImageIndex !== null && (
         <div className="fixed inset-0 z-50 flex items-center justify-center ">
-          <div className="relative max-w-3xl w-full px-4">
+          <div className="relative max-w-xl w-full px-4">
             {/* دکمه بستن */}
             <button
               onClick={closeModal}
@@ -125,11 +106,11 @@ function History() {
             <div className="bg-white/40 backdrop-blur-sm rounded-2xl p-4 shadow-lg flex flex-col items-center">
               <img
                 src={images[selectedImageIndex].src}
-                alt={`محله  - سال ${images[selectedImageIndex].year}`}
-                className="w-full h-auto rounded-xl max-h-[70vh] object-contain"
+                alt={`محله جمهوری  - سال ${images[selectedImageIndex].year}`}
+                className="w-full h-auto rounded-xl max-h-[50vh] object-contain"
               />
               <p className="mt-4 text-orange-900 text-lg font-semibold text-center">
-                محله - سال {images[selectedImageIndex].year}
+                محله جمهوری- سال {images[selectedImageIndex].year}
               </p>
 
               {/* دکمه‌های قبلی و بعدی */}

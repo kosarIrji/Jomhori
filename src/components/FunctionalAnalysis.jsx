@@ -23,14 +23,27 @@ export default function FunctionalAnalysis() {
           </span>
         </h3>
         <p className="md:leading-loose  whitespace-pre-line lg:leading-loose font-modam  text-justify text-base  ">
-          محله جمهوری بجنورد با غلبه کاربری‌ های مسکونی و حضور گسترده کاربری
-          ‌های تجاری و مختلط، ساختاری <strong>هماهنگ و سکونت‌ پذیر</strong> دارد. خدمات شهری
-          مانند آموزشی، اداری، درمانی و مذهبی در کنار فضا های عمومی چون <strong> پارک
-          فردوسی و سینما گلشن</strong>، کیفیت زندگی را ارتقا داده ‌اند. این تنوع عملکردی،
-          جمهوری را به یکی از <strong className="text-green-800">محله ‌های برخوردار و دارای ظرفیت رشد</strong> شهری تبدیل
-          کرده است. محله از منظر عملکردی، پویایی و آرامش را در خود جای داده است.
+          محله جمهوری با ترکیب متعادل از کاربری مسکونی، فعالیت‌های تجاری و
+          کاربری‌های چندعملکردی،{" "}
+          <strong className="text-purple-800">
+            محیطی پویا و در عین حال سکونت‌پذیر
+          </strong>{" "}
+          ایجاد کرده است. حضور فضاهای عمومی مانند پارک فردوسی و سینما گلشن،
+          همراه با دسترسی گسترده ساکنان به خدمات آموزشی، درمانی و مذهبی، این
+          محله را به گزینه‌ای مناسب برای زندگی شهری تبدیل کرده است.
         </p>
-      
+        {/* باکس ۳: نکته کلیدی */}
+        <div className="bg-white/40 mb-1 border-r-4 border-green-500 shadow-md mt-2 p-2 ">
+          <h4 className=" gap-2 text-green-600 ">
+            <span className="font-bold text-base"> نکته ساختاری:</span>
+          </h4>
+          <p className="font-modam text-base md:leading-loose lg:leading-loose  text-gray-800 ">
+       • الگوی مسکونی منسجم با حضور متعادل فعالیت‌های تجاری. <br/>• تعادل میان
+            آرامش سکونتی و پویایی روزمره محله. <br/>• دسترسی آسان به خدمات درمانی،
+            مذهبی و ضروری. <br/>• دسترسی آسان به خدمات درمانی، مذهبی و ضروری.
+          </p>
+        </div>
+        <p className="md:leading-loose  whitespace-pre-line lg:leading-loose font-modam  text-justify text-base  "><strong>"جمهوری محله‌ای است که همزمان آرامش سکونت و پویایی شهری را در خود جای داده است."</strong></p>
       </div>
       <div className=" lg:col-span-3 grid-cols-1  border bg-white/40 backdrop-blur-md  rounded-2xl shadow-sm pl-5 pr-5 pt-5   text-xl w-full">
         <FunctionalPieChart />

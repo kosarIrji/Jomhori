@@ -188,7 +188,7 @@ export default function EnhancedFloorChart({ chartType }) {
         <div className="loading-message">در حال بارگذاری داده‌ها...</div>
       ) : (
         <div className="chart-wrapper">
-          <ResponsiveContainer width="100%" height={350}>
+          <ResponsiveContainer width="100%" height={300}>
             {renderChart()}
           </ResponsiveContainer>
         </div>
